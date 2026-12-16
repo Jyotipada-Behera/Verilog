@@ -1,6 +1,18 @@
 # Verilog
 ## Latest learning:
 
+Lab 4.1 Assignment 4.1 8×16 Register File
+---
+8×16 register file with a shared 3-bit address bus, 16-bit read/write data buses, mutually exclusive read/write enables on `posedge CLK`, and asynchronous active-low reset (`RST`).
+
+- **Modules:** `register.v` (`Reg_File`) and `register_tb.v` (`register_tb`)
+- **Verification:** Self-checking testbench (2 write and 2 read scenarios) simulated at 100 MHz (`Test 1 PASSED`, `Test 2 PASSED`)
+
+![Lab 4.1 8×16 Register File Simulation](<./Lab 4.1 8 x 16 Register File/simulation.png>)
+---
+
+## Old
+
 Lab 4.0 Assignment 4.0 Modular 16-bit Signed ALU
 ---
 Parameterized, modular 16-bit ALU with registered outputs, asynchronous active-low reset, and a 2×4 block-enable decoder (`ALU_FUNC[3:2]`).
@@ -10,8 +22,6 @@ Parameterized, modular 16-bit ALU with registered outputs, asynchronous active-l
 
 ![Lab 4.0 16-bit Modular ALU Simulation Log](<./Lab 4.0 Assign 16 Bit ALU improved/log.png>)
 ---
-
-## Old
 
 Lab 3.1 Assignment 3.0 16-bit ALU & Testbench
 ---
