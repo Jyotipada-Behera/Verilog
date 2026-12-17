@@ -1,6 +1,18 @@
 # Verilog
 ## Latest learning:
 
+Lab 5.0 Assignment 5.0 Linear Feedback Shift Register (CRC)
+---
+8-bit right-shifting Galois LFSR for serial CRC generation (`SEED = 8'hD8`, XOR taps feeding `R7`, `R6`, and `R2`), supporting variable-length (1–4 byte) LSB-first serial `DATA` gated by `ACTIVE`, registered serial `CRC`/`Valid` outputs, and asynchronous active-low reset (`RST`).
+
+- **Modules:** `CRC.v` (`CRC`) and `CRC_tb.v` (`CRC_tb`)
+- **Verification:** File-driven self-checking testbench (`DATA_h.txt`, `Expec_Out_h.txt`) simulated at 10 MHz (`10/10 PASSED`)
+
+![Lab 5.0 LFSR CRC Simulation](<./Lab 5.0 LFSR/simulation.png>)
+---
+
+## Old
+
 Lab 4.1 Assignment 4.1 8×16 Register File
 ---
 8×16 register file with a shared 3-bit address bus, 16-bit read/write data buses, mutually exclusive read/write enables on `posedge CLK`, and asynchronous active-low reset (`RST`).
@@ -10,8 +22,6 @@ Lab 4.1 Assignment 4.1 8×16 Register File
 
 ![Lab 4.1 8×16 Register File Simulation](<./Lab 4.1 8 x 16 Register File/simulation.png>)
 ---
-
-## Old
 
 Lab 4.0 Assignment 4.0 Modular 16-bit Signed ALU
 ---
