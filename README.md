@@ -1,6 +1,18 @@
 # Verilog
 ## Latest learning:
 
+Lab 5.1 Assignment 5.1 Automatic Garage Door Controller
+---
+3-state Moore FSM (`IDLE`, `Mv_Dn`, `Mv_Up`) controlling up/down garage door motors (`UP_M`, `DN_M`) based on push-button activation (`Activate`) and limit sensors (`UP_Max`, `DN_Max`), with asynchronous active-low reset (`RST`) and decoupled combinational next-state and output logic.
+
+- **Modules:** `garage_door.v` (`garage_door`) and `garage_door_tb.v` (`garage_door_tb`)
+- **Verification:** Self-checking testbench simulated at 50 MHz covering full open/close cycles, mid-travel inputs, invalid sensor states, and asynchronous mid-travel reset (`11/11 PASSED`)
+
+![Lab 5.1 Garage Door Controller Simulation](<./Lab 5.1 Garage Door Controller/simulation.png>)
+---
+
+## Old
+
 Lab 5.0 Assignment 5.0 Linear Feedback Shift Register (CRC)
 ---
 8-bit right-shifting Galois LFSR for serial CRC generation (`SEED = 8'hD8`, XOR taps feeding `R7`, `R6`, and `R2`), supporting variable-length (1–4 byte) LSB-first serial `DATA` gated by `ACTIVE`, registered serial `CRC`/`Valid` outputs, and asynchronous active-low reset (`RST`).
@@ -10,8 +22,6 @@ Lab 5.0 Assignment 5.0 Linear Feedback Shift Register (CRC)
 
 ![Lab 5.0 LFSR CRC Simulation](<./Lab 5.0 LFSR/simulation.png>)
 ---
-
-## Old
 
 Lab 4.1 Assignment 4.1 8×16 Register File
 ---
