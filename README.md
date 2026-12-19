@@ -1,6 +1,17 @@
 # Verilog
 ## Latest learning:
 
+Lab 6.0 TCL Scripting — Part 1 (Basics)
+---
+Foundational TCL scripting exercises covering variables, command/variable substitution, quoting rules, expression evaluation (`expr`), string manipulation, and basic conditional checks.
+
+- **Labs:** `lab0.tcl` (`puts`, `set`, `expr`, `""` vs. `{}` grouping, and `\$` escaping), `lab1.tcl` (integer and floating-point arithmetic: `+`, `-`, `*`, `/`, `%`), and `lab2.tcl` (email parsing and domain replacement using `string length`, `string range`, `string last`, `string toupper`, `string match`, and `if`/`else`)
+- **Assignments:** `Ass0.tcl` (logical `&&`, `||`), `Ass1.tcl` (bitwise `&`, `|`, `^`), and `Ass2.tcl` (math functions `abs()`, `sqrt()`)
+- **Up Next (Part 2):** Flow control, lists & list manipulation, arrays, loops, procedures, file handling, and `regsub`
+---
+
+## Old
+
 Lab 5.1 Assignment 5.1 Automatic Garage Door Controller
 ---
 3-state Moore FSM (`IDLE`, `Mv_Dn`, `Mv_Up`) controlling up/down garage door motors (`UP_M`, `DN_M`) based on push-button activation (`Activate`) and limit sensors (`UP_Max`, `DN_Max`), with asynchronous active-low reset (`RST`) and decoupled combinational next-state and output logic.
@@ -10,8 +21,6 @@ Lab 5.1 Assignment 5.1 Automatic Garage Door Controller
 
 ![Lab 5.1 Garage Door Controller Simulation](<./Lab 5.1 Garage Door Controller/simulation.png>)
 ---
-
-## Old
 
 Lab 5.0 Assignment 5.0 Linear Feedback Shift Register (CRC)
 ---
