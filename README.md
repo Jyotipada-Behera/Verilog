@@ -1,16 +1,24 @@
 # Verilog
 ## Latest learning:
 
+Lab 6.0 TCL Scripting — Part 2 (Lists, Arrays, Procedures & File I/O)
+---
+Intermediate TCL scripting covering list and array manipulation, loops, pass-by-reference procedures, file handling, and regex-based Verilog automation.
+
+- **Labs:** `lab2_0.tcl` (list operations: `list`, `llength`, `lindex`, `lsearch`, `linsert`, `lappend`, `concat`, `lrange`, `join`, `for`/`foreach`), `lab2_1.tcl` (associative arrays and procedures: `array set`/`size`/`names`, `proc`, and `upvar` for GPA averaging), and `lab2_2.tcl` (file I/O and `regsub` converting `interface.txt` module ports into `interface_tb.txt` `reg`/`wire` testbench declarations with `i_`/`o_` prefixes)
+- **Assignments:** `Assgn2_0.tcl` (capitalizing a list of city names using `foreach`, `string index`/`toupper`/`range`/`cat`, and `lappend`), `Assgn2_1.tcl` (generating a formatted `Up_Dn_Counter` Verilog module header from parallel port-name and bit-width lists), and `Assgn2_2.tcl` (reading `rtl.txt` and flattening newline-separated RTL filenames into a single space-delimited string with `regsub -all`)
+- **Supporting Files:** `interface.txt`, `interface_tb.txt`, and `rtl.txt`
+---
+
+## Old
+
 Lab 6.0 TCL Scripting — Part 1 (Basics)
 ---
 Foundational TCL scripting exercises covering variables, command/variable substitution, quoting rules, expression evaluation (`expr`), string manipulation, and basic conditional checks.
 
 - **Labs:** `lab0.tcl` (`puts`, `set`, `expr`, `""` vs. `{}` grouping, and `\$` escaping), `lab1.tcl` (integer and floating-point arithmetic: `+`, `-`, `*`, `/`, `%`), and `lab2.tcl` (email parsing and domain replacement using `string length`, `string range`, `string last`, `string toupper`, `string match`, and `if`/`else`)
 - **Assignments:** `Ass0.tcl` (logical `&&`, `||`), `Ass1.tcl` (bitwise `&`, `|`, `^`), and `Ass2.tcl` (math functions `abs()`, `sqrt()`)
-- **Up Next (Part 2):** Flow control, lists & list manipulation, arrays, loops, procedures, file handling, and `regsub`
 ---
-
-## Old
 
 Lab 5.1 Assignment 5.1 Automatic Garage Door Controller
 ---
